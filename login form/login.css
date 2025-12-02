@@ -1,0 +1,109 @@
+header {
+    padding: 20px;
+    background-color: gray;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.log{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    
+    background-image:url('../asserts/27881.jpg') ;
+    background-attachment: fixed;
+    object-fit: contain;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    backdrop-filter: blur(5px);
+}
+
+.img {
+    padding-right: 3px;
+    border-radius: 100%;
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.list-container {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+li {
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.data-container {
+    border: 15px solid rgba(233, 233, 233, 0.718);
+    height: 400px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+    box-shadow: 25px 25px 15px rgba(0, 0, 0, 0.3);
+    background-color: rgba(248, 248, 248, 0.718);
+}
+
+.data {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    gap: 10px;
+    font-family: system-ui;
+    font-size: 25px;
+    font-weight: bold;
+
+}
+
+main {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.title {
+    text-align: center;
+    font-family: 'Trebuchet MS';
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.btn {
+    margin-top: 25px;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    background-color: gray;
+    color: white;
+    cursor: pointer;
+}
+
+.data input {
+    outline:none;
+    border: none;
+    border-bottom: 3px solid black;
+    padding: 5px;
+    font-size: 18px;
+}
+
