@@ -1,0 +1,139 @@
+header {
+    padding: 20px;
+    background-color: rgb(108, 107, 107);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.log{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    
+    background-image:url('../asserts/27881.jpg') ;
+    background-attachment: fixed;
+    object-fit: contain;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    backdrop-filter: blur(5px);
+}
+
+.img {
+    padding-right: 3px;
+    border-radius: 100%;
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.list-container {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    
+}
+
+.list-container a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+
+.list-container a:hover{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    transition: 0.5s;
+}
+
+
+li {
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.data-container {
+    border: 1px solid rgba(181, 181, 181, 0.708);
+    height: 400px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px;
+    box-shadow: 25px 25px 15px rgba(255, 255, 255, 0.3);
+    background:transparent;
+    color:  rgba(255, 255, 255, 0.751);
+}
+
+.logo img:hover{
+    transform: scale(1.5)  rotate(-360deg);
+    transition: transform 2s ease-in-out;
+}
+
+.data {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    gap: 10px;
+    font-family: system-ui;
+    font-size: 25px;
+    font-weight: bold;
+
+}
+
+main {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.title {
+    text-align: center;
+    font-family: 'Trebuchet MS';
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.btn {
+    margin-top: 25px;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    background-color: gray;
+    color: white;
+    cursor: pointer;
+}
+
+.data input {
+    outline:none;
+    border: none;
+    border-bottom: 3px solid rgb(253, 253, 253);
+    padding: 5px;
+    font-size: 18px;
+    border-radius: 10px;
+    background:transparent ;
+    color: whitesmoke;
+
+}
+
