@@ -1,6 +1,6 @@
 header {
     padding: 20px;
-    background-color: gray;
+    background-color: rgb(108, 107, 107);
     display: flex;
     justify-content: space-around;
     align-items: center;
@@ -37,7 +37,27 @@ body {
     display: flex;
     list-style: none;
     gap: 15px;
+    
 }
+
+.list-container a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+
+.list-container a:hover{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    transition: 0.5s;
+}
+
 
 li {
     color: rgb(0, 0, 0);
@@ -48,7 +68,7 @@ li {
 }
 
 .data-container {
-    border: 15px solid rgba(233, 233, 233, 0.718);
+    border: 1px solid rgba(181, 181, 181, 0.708);
     height: 400px;
     width: 400px;
     display: flex;
@@ -56,8 +76,14 @@ li {
     align-items: center;
     justify-content: center;
     border-radius: 25px;
-    box-shadow: 25px 25px 15px rgba(0, 0, 0, 0.3);
-    background-color: rgba(248, 248, 248, 0.718);
+    box-shadow: 25px 25px 15px rgba(255, 255, 255, 0.3);
+    background:transparent;
+    color:  rgba(255, 255, 255, 0.751);
+}
+
+.logo img:hover{
+    transform: scale(1.5)  rotate(-360deg);
+    transition: transform 2s ease-in-out;
 }
 
 .data {
@@ -102,8 +128,12 @@ main {
 .data input {
     outline:none;
     border: none;
-    border-bottom: 3px solid black;
+    border-bottom: 3px solid rgb(253, 253, 253);
     padding: 5px;
     font-size: 18px;
+    border-radius: 10px;
+    background:transparent ;
+    color: whitesmoke;
+
 }
 
